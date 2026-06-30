@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply transition-all duration-300;
+}
+
+body {
+  @apply bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 min-h-screen font-sans;
+}
+
+/* Button Styles */
+.btn-primary {
+  @apply px-6 py-3 bg-gradient-to-r from-blue-600 to-blue-700 text-white rounded-xl hover:from-blue-700 hover:to-blue-800 transition-all font-semibold shadow-lg hover:shadow-xl hover:scale-105 active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-secondary {
+  @apply px-6 py-3 bg-gray-600 text-white rounded-xl hover:bg-gray-700 transition-all font-semibold shadow-md hover:shadow-lg;
+}
+
+/* Card Styles */
+.card {
+  @apply bg-white/95 backdrop-blur-sm rounded-2xl shadow-lg p-6 border border-gray-200/50 hover:shadow-2xl transition-all;
+}
+
+.card-dark {
+  @apply bg-slate-700/50 backdrop-blur-sm rounded-2xl shadow-lg p-6 border border-slate-600/50 hover:shadow-2xl transition-all;
+}
+
+/* Badge Styles */
+.badge-high {
+  @apply inline-block px-3 py-1.5 bg-gradient-to-r from-red-500 to-red-600 text-white rounded-full text-xs font-bold tracking-wide shadow-md;
+}
+
+.badge-medium {
+  @apply inline-block px-3 py-1.5 bg-gradient-to-r from-yellow-500 to-yellow-600 text-white rounded-full text-xs font-bold tracking-wide shadow-md;
+}
+
+.badge-low {
+  @apply inline-block px-3 py-1.5 bg-gradient-to-r from-green-500 to-green-600 text-white rounded-full text-xs font-bold tracking-wide shadow-md;
+}
+
+/* Input Styles */
+input[type="text"],
+input[type="url"],
+input[type="email"],
+textarea {
+  @apply w-full px-4 py-3 bg-white/90 border-2 border-gray-300/50 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all placeholder-gray-400 hover:border-gray-400;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  @apply w-5 h-5 rounded accent-blue-600 cursor-pointer;
+}
+
+/* Loading Spinner */
+.loading-spinner {
+  @apply animate-spin h-8 w-8 text-blue-400 drop-shadow-lg;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.animate-slideIn {
+  animation: slideIn 0.4s ease-out;
+}
+
+/* Utility Classes */
+.glass {
+  @apply bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent;
+}
+
+.hover-lift {
+  @apply hover:shadow-2xl hover:-translate-y-2 transition-all;
+}
